@@ -137,6 +137,8 @@ The fields of `output/german_phrases_etal.tsv` are as follows:
    `rw_freq_src == 1`. This field is deprecated.
 - `rw_freq_cat`: The frequency as a category: `n_idiom_lt10`, `n_idiom_10_50`, `n_idiom_gt50`,
    `n_idiom_None`. The value is `n_idiom_None` when `rw_freq_str == 'n_idint_nan'`.
+   Note that the valid values all contain the string 'idiom' even for notes that are
+   not idioms. We might correct this in the future.
 - `rw_freq_src`: 1 or 2. 1 is for notes where we calculated the frequency estimate as in our [german-idiom-freq](https://github.com/ghrgriner/german-idiom-freq) repository. That is, 1 is used for idioms with entries in either the English-language or German-language
    Wiktionary as of 2025. The value 2 is used for frequency estimates that we created for this project using the same
    methodology as the repository, except we have not done any manual review and correction of the results.
