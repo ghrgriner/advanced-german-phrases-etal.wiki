@@ -133,9 +133,18 @@ The fields of `output/german_phrases_etal.tsv` are as follows:
    frequency.
 - `rw_freq_str`: The count in a string format as `n_idint_[freq]`. This is always populated
    for idioms and other notes in the 'German' sheet. If the note was not an analyzed idiom,
-   then `n_idint_nan` is used. This field is deprecated.
+   then `n_idint_nan` is used. The field only reflects frequency info for records where
+   `rw_freq_src == 1`. This field is deprecated.
 - `rw_freq_cat`: The frequency as a category: `n_idiom_lt10`, `n_idiom_10_50`, `n_idiom_gt50`,
    `n_idiom_None`. The value is `n_idiom_None` when `rw_freq_str == 'n_idint_nan'`.
+- `rw_freq_src`: 1 or 2. 1 is for notes where we calculated the frequency estimate as in our [german-idiom-freq](https://github.com/ghrgriner/german-idiom-freq) repository. That is, 1 is used for idioms with entries in either the English-language or German-language
+   Wiktionary as of 2025. The value 2 is used for frequency estimates that we created for this project using the same
+   methodology as the repository, except we have not done any manual review and correction of the results.
+- `rw_freq_manrev`: 'P' indicates that the frequency estimate probably needs manual review and correction for this
+   note. For example, for the note 'Hausarrest geben (einem Kind)', the frequency was calculated by searching for the
+   string 'Hausarrest' and forms of the verb 'geben'. However, this search is likely too broad as it will include
+   house arrest given to adults as punishment. The code 'P' indicates 'Pending', but we might not perform this manual
+   review ever. This field is only populated when `rw_freq_src == 2`.
 - `de_headword`: If the headword was manually assigned, the manually assignment rules are provided.
    Generally, we attempt to assign a headword that will give a Wiktionary page
    with useful information, but this isn't always possible. See elsewhere (wiki page TBD) 
