@@ -24,3 +24,7 @@
    calculate estimates for phrases unlikely to be seen in an encyclopedia. Among these exclusions are interjections,
    greetings, and phrases written in the first person (e.g., using 'I' or 'my') or that address another person (e.g., containing 'du' or 'Sie'). 
 
+2. As mentioned above, in some cases we haven't shared enough fields to make a usable flashcard (`use_note == 'N'`). We currently handle this
+   by excluding such notes from the deck. It may be better to put such incomplete notes in the deck. This will make it easier
+   for users with no programming experience to fill in the missing information (if they want to). The down side is that
+   users will have to delete or filter out such notes when studying if they don't want to make the updates themselves.
