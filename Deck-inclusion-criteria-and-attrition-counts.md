@@ -1,27 +1,27 @@
-The counts below are for the data in the v2026.12.09 release.
+The counts below are for the data in the v2026.12.13 release.
 
 ```
 -----------------------------------------------------------
-Sheet == M:                                            1564
-    and (en1 not blank                                 1492
-    and (de3p right length (*)                         1470
-    and (any example [ex])                              940
-    and (any public ex))))                              844
+Sheet == M:                                            1551
+    and (en1 not blank                                 1491
+    and (de3p right length (*)                         1479
+    and (any example [ex])                              949
+    and (any public ex))))                              853
 -----------------------------------------------------------
-Sheet == G:                                            2453
-    and ((gc_front != ST                                926
-    and (en1 or de_answer) not blank) (*)               794
-     or ((gc_front == ST                               1527
-       and (no suppressed non-exs                      1238
-       and (at least one front public ex/non-ex         970
-       and (all front ex/non-ex are public))))) (†) (*) 933
+Sheet == G:                                            2434
+    and ((gc_front != ST                                909
+    and (en1 or de_answer) not blank) (*)               788
+     or ((gc_front == ST                               1525
+       and (no suppressed non-exs                      1241
+       and (at least one front public ex/non-ex         981
+       and (all front ex/non-ex are public))))) (†) (*) 945
 Sheet == G and gc_front == ST and 
-    (en1 or de_answer) and not prev row (‡) (*)         477
+    (en1 or de_answer) and not prev row (‡) (*)         475
 -----------------------------------------------------------
-Total notes in repo                                    4017
-Total notes in _deck.tsv: (sum rows with (*))          3674
-Total (*) with at least one public example             2113
-Total English not blank                                3098
+Total notes in repo                                    3985
+Total notes in _deck.tsv: (sum rows with (*))          3687
+Total (*) with at least one public example             2132
+Total English not blank                                3092
 -----------------------------------------------------------
 ```
 
