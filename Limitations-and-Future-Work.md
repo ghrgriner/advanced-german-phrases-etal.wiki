@@ -14,9 +14,13 @@
 
 ### Limitations that might be addressed
 
-1. The deck currently has frequency estimates for idioms in the German-language or English-language Wiktionaries in 2025. This
-   results in n=504 notes whose phrases we consider to be 'high frequency'. However, about 3000 notes in the deck do not have
-   a frequency estimate shared. We are in the process of adding these, with a target of January 2027. We expect this to substantially
-   increase the number of notes in the 'high frequency' category. For example, we expect to add frequencies on about 2800 notes.
-   We have completed 1800 and now have n=1400 'high frequency' notes. So we expect the total when complete to be around n=2000.
+1. The frequency estimates for the phrases were calculated in two stages. The first estimates were completed for
+   for idioms in the German-language or English-language Wiktionaries in 2025. This
+   results in n=504 notes whose phrases we consider to be 'high frequency' (count >= 10). The other estimates were created for this 
+   project and another n=1315 'high frequency' notes were identified. The initial estimates have `rw_freq_src == 1`
+   and the latter have `rw_freq_src == 2`. Note that some of the latter estimates probably need to be revised using
+   manual review. These have `rw_freq_manrev == 'P'`. However, we do not have a time frame for this and may not do it.
+   We did not calculate frequency estimates for phrases from _Deutsch im Blick_ / _Grimm Grammar_. We also did not
+   calculate estimates for phrases unlikely to be seen in an encyclopedia. Among these exclusions are interjections,
+   greetings, and phrases written in the first person (e.g., using 'I' or 'my') or that address another person (e.g., containing 'du' or 'Sie'). 
 
